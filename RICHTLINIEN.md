@@ -27,7 +27,7 @@ Grammatik (Artikel, Kasus, Präpositionen, Perfekt/Präteritum, Nebensätze, Kon
 Bereits verwendet (nicht wiederholen): siehe `plan.json` (Titel).
 
 ## Werbethemen (rotieren, Fristen zuerst)
-Intensivkurse A1–C1 (Starttermine!), FSP-Kurs Ärzte/Zahnärzte, FSP-Prüfungssimulation, telc-Termine des Folgemonats, telc-Preise, digitaler TestDaF (Anmeldefristen!), onSET, Einstufungstest (kostenlos, online), Probetag/Flexibilität, Privatunterricht, Crash-Kurs telc C1 Hochschule. Zuerst Einträge aus `reserve_werbung` verwenden.
+Intensivkurse A1–C1 (Starttermine!), FSP-Kurs Ärzte/Zahnärzte, FSP-Prüfungssimulation (ab 12.01.2027 jeden Dienstag 15 Uhr), telc-Termine des Folgemonats, telc-Preise, digitaler TestDaF (Anmeldefristen!), onSET, Einstufungstest (kostenlos, online), Probetag/Flexibilität, Privatunterricht, Crash-Kurs telc C1 Hochschule. Zuerst Einträge aus `reserve_werbung` verwenden.
 Alle Fakten, Preise und Termine NUR aus `daten/`. Nichts erfinden. Fehlen Daten (z. B. telc nach Juni 2027), Thema meiden und in der Benachrichtigung darauf hinweisen.
 
 ## Gestaltung
@@ -38,7 +38,7 @@ Alle Fakten, Preise und Termine NUR aus `daten/`. Nichts erfinden. Fehlen Daten 
 - Für Reels die Folien zusätzlich als `reels/NN.json` speichern (für spätere Sprachaufnahme) und ein Sprechskript (1 Satz pro Folie) im Plan-Eintrag unter `sprechskript` ablegen.
 
 ## Karussell-Posts (mehrere Bilder)
-- Hin und wieder, wenn das Thema es hergibt, einen Post als **Karussell** mit 3–6 Bildern anlegen (Instagram erlaubt 2–10). Gut geeignet: Wortschatz-Reihen, Schritt-für-Schritt-Grammatik, „5 typische Fehler“, Prüfungsablauf (telc/FSP), Vorher-Nachher-Sätze. Etwa 1 Karussell alle 2 Wochen, nicht öfter als 1 pro Woche.
+- Lern-Posts mit **Wisch-Funktion (Karussell)** sind gewünscht: **etwa 3 Karussells pro Monat** (in 3 von 4 Wochen ein Lern-Post als Karussell mit 4–6 Bildern; Instagram erlaubt 2–10), höchstens 1 pro Woche. Nicht fest an einen Tag gebunden; bevorzugt Montag, da Freitag oft ein Reel ist. Gut geeignet: Wortschatz-Reihen, Schritt-für-Schritt-Grammatik, „5 typische Fehler“, Prüfungsablauf (telc/FSP), Vorher-Nachher-Sätze.
 - Bild 1 = Titelbild mit klarer Überschrift („Wischen ➜“ als kleiner Hinweis unten), danach je ein Punkt pro Bild, letztes Bild = Zusammenfassung oder Hinweis auf die RBI Sprachschule.
 - Alle Bilder im selben Stil (`lernen` bzw. `werbung`), Format 4:5, Dateinamen `JJJJ-MM/rbi-NN-stichwort-1.jpg`, `-2.jpg` …
 - Plan-Eintrag: typ "karussell", `bild_urls` (Liste in Reihenfolge), `bild_url` = erstes Bild (Titelbild).

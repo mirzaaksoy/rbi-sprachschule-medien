@@ -45,7 +45,7 @@ Probetag jederzeit möglich, Niveauwechsel möglich, kein Zwang, locker/flexibel
 
 ## Weitere Preise (Produktseiten)
 - Privatunterricht: 40 € pro Stunde (45 Min), Paket 6 Std = 240 € (vom Nutzer bestätigt)
-- FSP-Prüfungssimulation: 60 €, online live, 60 Min, Di/Do auf Anfrage
+- FSP-Prüfungssimulation: 60 €, online live, 60 Min. Ab 12.01.2027 fester Termin: NUR jeden Dienstag um 15:00 Uhr (kein Donnerstag, nicht mehr „nach Absprache“). Bis 11.01.2027 galt: Di/Do auf Anfrage.
 - onSET: 25 €, auf Anfrage
 - Crash-Kurs telc C1 Hochschule: 150 € / 12 UE, jede Woche, max. 5 TN
 - TestDaF: Gebühr über testdaf.de (kein RBI-Preis), Anmeldung über testdaf.de
