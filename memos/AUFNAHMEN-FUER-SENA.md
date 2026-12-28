@@ -1,6 +1,6 @@
 # Sprachaufnahmen für Sena
 
-Stand: 22.12.2026. Diese Reels sind fertig gestaltet und warten nur noch auf Ihre Stimme. **Ohne Ton wird kein Reel veröffentlicht.**
+Stand: 28.12.2026. Diese Reels sind fertig gestaltet und warten nur noch auf Ihre Stimme. **Ohne Ton wird kein Reel veröffentlicht.**
 
 ## So geht's
 1. Den Text unten ruhig und deutlich vorlesen (Handy-Sprachmemo reicht, leiser Raum, Handy ca. 20 cm vom Mund).
@@ -17,7 +17,16 @@ Stand: 22.12.2026. Diese Reels sind fertig gestaltet und warten nur noch auf Ihr
 4. Achtung: Nach dass sagt man immer wissen, also: Ich weiß, dass der Kurs morgen beginnt.
 5. Merken Sie sich: Ich weiß es – ich kenne ihn. Mehr Tipps bei der RBI Sprachschule!
 
-## 2. Reel 03: seit oder vor?  →  Datei `memos/03.m4a`
+## 2. Reel 35: u oder ü? (Aussprache)  →  Datei `memos/35.m4a`
+**Geplant für 15.01.2027 – Aufnahme bitte bis 14.01.2027, 12 Uhr**
+
+1. U oder ü? Hören Sie den Unterschied?
+2. Beim u sind die Lippen rund und die Zunge ist hinten: Mutter, Zug – beim ü ist die Zunge vorne: Mütter, Züge.
+3. So geht das ü: Sagen Sie lang i und machen Sie dabei die Lippen rund wie beim u.
+4. Sprechen Sie mit: Buch – Bücher, Bruder – Brüder, fünf, müde, Tür.
+5. Merken Sie sich: ü ist i mit runden Lippen. Mehr Tipps bei der RBI Sprachschule!
+
+## 3. Reel 03: seit oder vor?  →  Datei `memos/03.m4a`
 Noch ohne Termin – wird auf den nächsten freien Freitag gelegt, sobald die Aufnahme da ist
 
 1. Seit oder vor? Das verwechseln viele.
@@ -25,7 +34,7 @@ Noch ohne Termin – wird auf den nächsten freien Freitag gelegt, sobald die Au
 3. Vor heißt: Es ist vorbei. Ich bin vor drei Jahren nach Düsseldorf gekommen.
 4. Mehr Tipps? Folgen Sie der RBI Sprachschule!
 
-## 3. Reel 09: drei Redewendungen  →  Datei `memos/09.m4a`
+## 4. Reel 09: drei Redewendungen  →  Datei `memos/09.m4a`
 Noch ohne Termin – wird auf den nächsten freien Freitag gelegt, sobald die Aufnahme da ist
 
 1. Drei Redewendungen, die Sie kennen sollten.
@@ -34,7 +43,7 @@ Noch ohne Termin – wird auf den nächsten freien Freitag gelegt, sobald die Au
 4. Ich drücke dir die Daumen. Das heißt: Ich wünsche dir viel Glück.
 5. Welche Redewendung kennen Sie noch? Schreiben Sie es in die Kommentare!
 
-## 4. Reel 25: Telefonieren auf Deutsch  →  Datei `memos/25.m4a`
+## 5. Reel 25: Telefonieren auf Deutsch  →  Datei `memos/25.m4a`
 Noch ohne Termin – wird auf den nächsten freien Freitag gelegt, sobald die Aufnahme da ist
 
 1. Telefonieren auf Deutsch: drei Sätze, die Ihnen sicher helfen.
