@@ -1,6 +1,6 @@
 # Sprachaufnahmen für Sena
 
-Stand: 28.12.2026. Diese Reels sind fertig gestaltet und warten nur noch auf Ihre Stimme. **Ohne Ton wird kein Reel veröffentlicht.**
+Stand: 31.12.2026. Diese Reels sind fertig gestaltet und warten nur noch auf Ihre Stimme. **Ohne Ton wird kein Reel veröffentlicht.**
 
 ## So geht's
 1. Den Text unten ruhig und deutlich vorlesen (Handy-Sprachmemo reicht, leiser Raum, Handy ca. 20 cm vom Mund).
@@ -9,7 +9,7 @@ Stand: 28.12.2026. Diese Reels sind fertig gestaltet und warten nur noch auf Ihr
 4. Das Video wird automatisch an die Länge Ihrer Aufnahme angepasst. Ideal sind 15–30 Sekunden.
 
 ## 1. Reel 29: kennen oder wissen?  →  Datei `memos/29.m4a`
-**Geplant für 01.01.2027 – Aufnahme bitte bis 31.12.2026, 12 Uhr**
+Noch ohne Termin (01.01. ohne Ton nicht möglich) – wird auf den nächsten freien Freitag gelegt, sobald die Aufnahme da ist
 
 1. Kennen oder wissen? Ein typischer Fehler, einfach erklärt.
 2. Kennen benutzen wir für Personen, Orte und Dinge: Ich kenne Frau Weber. Ich kenne Düsseldorf gut.

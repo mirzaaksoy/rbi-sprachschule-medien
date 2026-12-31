@@ -362,7 +362,7 @@
   },
   {
    "nr": "29",
-   "datum": "2027-01-01",
+   "datum": null,
    "titel": "Deutsch-Tipp: kennen oder wissen?",
    "kategorie": "deutsch-lernen",
    "typ": "reel",
@@ -513,21 +513,33 @@
     "https://raw.githubusercontent.com/mirzaaksoy/rbi-sprachschule-medien/main/2027-01/rbi-36-einkaufen-5.jpg",
     "https://raw.githubusercontent.com/mirzaaksoy/rbi-sprachschule-medien/main/2027-01/rbi-36-einkaufen-6.jpg"
    ]
-  }
- ],
- "reserve_werbung": [
+  },
+  {
+   "nr": "37",
+   "datum": "2027-01-01",
+   "titel": "Deutsch-Tipp: nicht oder kein?",
+   "kategorie": "deutsch-lernen",
+   "typ": "bild",
+   "bild_url": "https://raw.githubusercontent.com/mirzaaksoy/rbi-sprachschule-medien/main/2027-01/rbi-37-nicht-kein.jpg",
+   "video_url": null,
+   "text_instagram": "nicht oder kein? Ein typischer Fehler – einfach erklärt 🤔\n\n✅ kein = vor Nomen ohne Artikel oder mit „ein“\nIch habe ein Auto. → Ich habe kein Auto. · Ich habe keine Zeit.\n\n✅ nicht = vor Verben, Adjektiven, Orten …\nIch komme nicht. · Das ist nicht teuer. · Er wohnt nicht hier.\n\n✅ nicht = auch vor Nomen mit „der/die/das“\nDas ist nicht der Bus nach Neuss.\n\n⚠️ Typischer Fehler:\n❌ Ich habe nicht Hunger.\n✅ Ich habe keinen Hunger.\n\n💡 Tipp: Nomen ohne der/die/das? Dann meistens „kein“.\n\nBilden Sie einen Satz mit „kein“ – schreiben Sie ihn in die Kommentare! 👇\n\n📚 Deutsch lernen mit der RBI Sprachschule – Intensivkurse A1–C1 in Düsseldorf. Link in Bio.\n\n#deutschlernen #deutschtipps #grammatik #typischefehler #negation #learngerman #rbisprachschule",
+   "text_facebook": "nicht oder kein? Ein typischer Fehler – einfach erklärt 🤔\n\n✅ kein = vor Nomen ohne Artikel oder mit „ein“\nIch habe ein Auto. → Ich habe kein Auto. · Ich habe keine Zeit.\n\n✅ nicht = vor Verben, Adjektiven, Orten …\nIch komme nicht. · Das ist nicht teuer. · Er wohnt nicht hier.\n\n✅ nicht = auch vor Nomen mit „der/die/das“\nDas ist nicht der Bus nach Neuss.\n\n⚠️ Typischer Fehler:\n❌ Ich habe nicht Hunger.\n✅ Ich habe keinen Hunger.\n\n💡 Tipp: Nomen ohne der/die/das? Dann meistens „kein“.\n\nBilden Sie einen Satz mit „kein“ – schreiben Sie ihn in die Kommentare! 👇\n\n📚 Deutsch lernen mit der RBI Sprachschule – Intensivkurse A1–C1 in Düsseldorf. rbi-duesseldorf.de\n\n#deutschlernen #deutschtipps #grammatik #typischefehler #negation #learngerman #rbisprachschule",
+   "status": "geplant"
+  },
   {
    "nr": "10",
-   "datum": null,
+   "datum": "2027-01-20",
    "titel": "Crash-Kurs telc C1 Hochschule",
    "typ": "bild",
    "bild_url": "https://raw.githubusercontent.com/mirzaaksoy/rbi-sprachschule-medien/main/2026-11/rbi-10-c1-crashkurs.jpg",
    "video_url": null,
    "text_instagram": "telc C1 Hochschule in Sicht? Unser Crash-Kurs bringt Sie in Form. 💪\n\n✔️ 12 Unterrichtsstunden (3 × 4 UE)\n✔️ Modelltest inklusive\n✔️ Schriftlich, mündlich oder beides\n✔️ Maximal 5 Teilnehmende\n✔️ Präsenz, online oder beides\n💶 150 €\n\nStart jede Woche – Link in Bio.\n\n#telcc1hochschule #c1hochschule #studiumindeutschland #prüfungsvorbereitung #düsseldorf #rbisprachschule",
    "text_facebook": "telc C1 Hochschule in Sicht? Unser Crash-Kurs bringt Sie in Form. 💪\n\n✔️ 12 Unterrichtsstunden (3 × 4 UE)\n✔️ Modelltest inklusive\n✔️ Schriftlich, mündlich oder beides\n✔️ Maximal 5 Teilnehmende\n✔️ Präsenz, online oder beides\n💶 150 €\n\nStart jede Woche auf rbi-duesseldorf.de.\n\n#telcc1hochschule #c1hochschule #studiumindeutschland #prüfungsvorbereitung #düsseldorf #rbisprachschule",
-   "status": "reserve",
+   "status": "geplant",
    "kategorie": "werbung"
-  },
+  }
+ ],
+ "reserve_werbung": [
   {
    "nr": "12",
    "datum": null,
